@@ -5,7 +5,7 @@
 
 AI 코딩 에이전트의 작업 상태를 실시간으로 감지해 화면 위에서 살아 움직이는 데스크톱 펫입니다. 프롬프트를 입력하면 생각하고, 툴이 실행되면 타이핑하고, 서브에이전트가 늘어나면 저글링하고, 작업이 완료되면 기뻐하고, 자리를 비우면 잠드는 — 당신의 코딩 세션을 함께하는 동반자입니다.
 
-[GitAnimals](https://gitanimals.org) 캐릭터를 활용하며, [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk)를 기반으로 만들어졌습니다.
+[GitAnimals](https://gitanimals.org?utm_source=github&utm_medium=readme&utm_campaign=gitanimals-on-desk) 캐릭터를 활용하며, [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk)를 기반으로 만들어졌습니다.
 
 > Windows 11, macOS, Ubuntu/Linux를 지원합니다.
 
@@ -90,7 +90,7 @@ Claude Code가 툴 실행 권한을 요청할 때, 터미널 대신 화면에 �
 ## Acknowledgments
 
 - 이 프로젝트는 [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) by [@rullerzhou-afk](https://github.com/rullerzhou-afk)를 기반으로 만들어졌습니다.
-- 캐릭터는 [GitAnimals](https://gitanimals.org)의 아트워크를 사용합니다.
+- 캐릭터는 [GitAnimals](https://gitanimals.org?utm_source=github&utm_medium=readme&utm_campaign=gitanimals-on-desk)의 아트워크를 사용합니다.
 
 ## License
 
@@ -98,4 +98,4 @@ Claude Code가 툴 실행 권한을 요청할 때, 터미널 대신 화면에 �
 
 **아트워크(assets/)는 MIT 라이선스에 포함되지 않습니다.** 저작권은 각 권리자에게 있습니다. 자세한 내용은 [assets/LICENSE](assets/LICENSE)를 참고하세요.
 
-- **GitAnimals** 캐릭터 아트워크의 저작권은 [GitAnimals](https://gitanimals.org)에 있습니다.
+- **GitAnimals** 캐릭터 아트워크의 저작권은 [GitAnimals](https://gitanimals.org?utm_source=github&utm_medium=readme&utm_campaign=gitanimals-on-desk)에 있습니다.
